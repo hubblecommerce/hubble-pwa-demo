@@ -5,18 +5,13 @@
                 <LanguageIcon class="h-5 w-5" fill="none" />
             </div>
         </label>
-        <div tabindex="0" class="card card-sm dropdown-content w-52 mt-3 bg-base-100 shadow">
-            <div class="card-body">
-                <select v-model="selectedLanguage" class="select select-ghost select-primary max-w-xs">
-                    <option disabled selected>
-                        Language
-                    </option>
-                    <option v-for="language of availableLanguages" :key="language.id" :value="language.route">
-                        {{ language.name }}
-                    </option>
-                </select>
-            </div>
-        </div>
+        <ul tabindex="0" class="menu menu-sm dropdown-content z-50 w-52 mt-3 rounded-box bg-base-100 shadow">
+            <li v-for="language of availableLanguages" :key="language.id">
+                <a :class="{ active: selectedLanguage === language.route }" @click="selectedLanguage = language.route">
+                    {{ language.name }}
+                </a>
+            </li>
+        </ul>
     </div>
 </template>
 

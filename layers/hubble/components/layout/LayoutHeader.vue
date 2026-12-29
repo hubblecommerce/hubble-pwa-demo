@@ -3,7 +3,7 @@
         <nav class="bg-base-100 shadow-md relative z-40">
             <div class="navbar container m-auto px-2 lg:px-6">
                 <div class="navbar-start">
-                    <LayoutNavigationMobile :navigation="navigation" />
+                    <LayoutNavigationMobile />
                     <MiscLink to="/" class="btn btn-ghost normal-case text-xl p-0">
                         hubble PWA
                     </MiscLink>
@@ -22,18 +22,13 @@
                                 <SwatchIcon class="h-5 w-5" fill="none" />
                             </div>
                         </label>
-                        <div tabindex="0" class="card card-sm dropdown-content w-52 mt-3 bg-base-100 shadow">
-                            <div class="card-body">
-                                <select v-model="colorMode.preference" class="select select-ghost select-primary max-w-xs">
-                                    <option disabled selected>
-                                        Theme
-                                    </option>
-                                    <option v-for="theme of themes" :key="theme">
-                                        {{ theme }}
-                                    </option>
-                                </select>
-                            </div>
-                        </div>
+                        <ul tabindex="0" class="menu menu-sm dropdown-content z-50 w-52 mt-3 rounded-box bg-base-100 shadow">
+                            <li v-for="theme of themes" :key="theme">
+                                <a :class="{ active: colorMode.preference === theme }" @click="colorMode.preference = theme">
+                                    {{ theme }}
+                                </a>
+                            </li>
+                        </ul>
                     </div>
 
                     <div

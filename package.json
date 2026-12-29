@@ -16,9 +16,9 @@
     "npm": ">=10.9.0"
   },
   "devDependencies": {
-    "nuxt": "^4.7.0"
+    "nuxt": "^4.7.1"
   },
   "dependencies": {
-    "@hubblecommerce/hubble": "^3.2.3"
+    "@hubblecommerce/hubble": "^3.3.0"
   }
 }

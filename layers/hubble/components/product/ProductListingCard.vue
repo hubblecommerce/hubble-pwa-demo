@@ -28,12 +28,12 @@
                 </MiscLink>
                 <button
                     :disabled="isAddingToCart"
-                    class="btn btn-secondary text-center relative"
+                    class="btn btn-secondary text-center"
                     role="button"
                     @click="onAddToCart()"
                 >
-                    <span :class="{ invisible: isAddingToCart }">{{ t('productCard.addToCart') }}</span>
-                    <span v-if="isAddingToCart" class="loading absolute inset-0 m-auto" />
+                    <span v-if="isAddingToCart" class="loading" />
+                    {{ t('productCard.addToCart') }}
                 </button>
             </div>
         </div>
