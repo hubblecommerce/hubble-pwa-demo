@@ -34,9 +34,6 @@
                                 Excellent performance and usability
                             </div>
                         </div>
-                        <div class="mockup-code border-base-content w-full flex-1 max-w-xs lg:max-w-none border-2 border-opacity-20 bg-transparent pb-6 text-left text-current lg:mx-0">
-                            <pre data-prefix="$"><code>npx @hubblecommerce/launcher &lt;project-name&gt;</code></pre>
-                        </div>
                     </div>
                     <div class="mt-4 flex flex-1 justify-center space-x-2 lg:mt-6 lg:justify-start">
                         <MiscLink no-prefetch to="/navigation/a515ae260223466f8e37471d279e6406" class="btn btn-ghost btn-active lg:btn-lg normal-case">
